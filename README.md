@@ -108,7 +108,7 @@ climatology chosen per fold on training years (EF-P), and EF-1m adjusted with la
 detection count (EF-L). The analyses ran in twenty-one rounds (phases A to U; phase F in version 2.5.0, phase G in 2.6.0, phase H in 2.7.0, phases I to L in 2.8.0, phase M in 2.9.0, phase N in 2.10.0, phase O in 2.11.0 and 2.11.1, phase P in 2.11.2, phase Q in 2.11.3, phase R in 2.11.4, phase S in 2.11.5, phases T and U in 2.11.6). For each round the design
 and the decision rules were written and committed before any script ran; `registration/` holds
 those records with their results (in Indonesian, `Hasil_Patokan_6.md` to `Hasil_Patokan_20.md` and `Hasil_Patokan_22.md` to `Hasil_Patokan_27.md`);
-`Hasil_Patokan_21.md` registers the evaluation of the 2026 season, with four dated addenda, and
+`Hasil_Patokan_21.md` registers the evaluation of the 2026 season, with five dated addenda, and
 `RIWAYAT_COMMIT.md` lists the commits of every record with their time stamps.
 Phase G tests EF-L on the MODIS years 2003-2011, which no earlier round had scored: the MODIS
 standard-processing archive (`MODIS_SP`) is downloaded with the same box and filter, and a panel is
@@ -149,7 +149,15 @@ Phase U (`patokan_iklim_u.py`, `patokan_iklim_u_modis.py`) gives the index terms
 four season-region cells (EF-ES, EF-LES) and re-scores every model-reference cell with Brier skill as one ratio,
 a two-stage interval with provinces resampled, and Holm's adjustment within each target-reference family. The 2026 evaluation (`Hasil_Patokan_21.md`) was registered on 9 November 2026, with a fourth addendum on 10
 November whose prediction coefficients `patokan_ramalan_2026.py` computes from the phase R logs,
-before standard-processing 2026 detections were released, and is to be run once with this code. The MODIS
+and is to be run once with this code. **Correction, 29 December 2026 (fifth addendum, version 2.11.7):** versions 2.11.0
+to 2.11.6 say that the protocol was registered before standard-processing 2026 detections were released and that the
+authors had not downloaded or seen 2026 detection counts. Both statements were wrong. The authors had downloaded
+VIIRS S-NPP detections for all of Indonesia for 1 January to 26 August 2026 (standard processing up to 27 April) on
+26-27 August, and for a box around West Kalimantan up to 26 October on 27 October, and had tabulated the counts for West
+Kalimantan; the monthly counts of its 14 districts to August 2026 have been in `data/panel_bulanan.csv` since version
+1.0.0. No national 2026 panel, forecast or score of this benchmark had been computed. S-NPP data ended on 2 November
+2026, so the addendum also scores every test year 2020-2026 on January to October only and withdraws the planned 2027
+registration. The MODIS
 data are not included; the scripts below rebuild them.
 The commit identifiers in them refer to the authors' working repository; header paragraphs that
 named internal review files were shortened, and nothing else was changed; in the phase S logs the

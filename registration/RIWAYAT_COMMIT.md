@@ -102,6 +102,7 @@ repositori penulis; isi commit itu sendiri hanya dapat diperiksa di repositori p
 - `7a3dec9` 2026-11-09T19:01:30+07:00 docs(kebakaran): text round on panel 23 majors that need no new numbers (third dated addendum)
 - `f0b9159` 2026-11-10T11:29:24+07:00 docs(kebakaran): fourth dated addendum to the 2026 protocol, a conditional prediction of the fire-level relation
 - `a45aaf5` 2026-11-10T11:29:51+07:00 docs(kebakaran): record the coefficients of the conditional 2026 fire-level prediction
+- `350f05d2` 2026-12-29T18:36:36+07:00 docs(kebakaran): fifth dated addendum to the 2026 protocol, correct the 2026 data status and withdraw 2027
 
 ## Hasil_Patokan_22.md
 
